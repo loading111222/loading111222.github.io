@@ -1,1 +1,381 @@
-<h1>欢迎来到lin的主页！<h1>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026年增值税新法及配套文件查询</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1a5f7a 0%, #2a9d8f 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+        
+        .content {
+            padding: 30px;
+        }
+        
+        .qr-section {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        #qrcode {
+            margin: 20px auto;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            display: inline-block;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .qr-instructions {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-size: 0.95rem;
+            border-left: 4px solid #2a9d8f;
+            text-align: left;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .section-title {
+            font-size: 1.6rem;
+            color: #1a5f7a;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section-title i {
+            color: #2a9d8f;
+        }
+        
+        .laws-list {
+            margin-top: 20px;
+        }
+        
+        .law-item {
+            padding: 18px 20px;
+            margin-bottom: 15px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #2a9d8f;
+            transition: all 0.3s ease;
+        }
+        
+        .law-item:hover {
+            background-color: #e9f7f5;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+        }
+        
+        .law-link {
+            display: block;
+            text-decoration: none;
+            color: inherit;
+        }
+        
+        .law-title {
+            font-weight: 600;
+            color: #1a5f7a;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .law-title i {
+            color: #2a9d8f;
+            font-size: 0.9rem;
+        }
+        
+        .law-url {
+            font-size: 0.9rem;
+            color: #6c757d;
+            word-break: break-all;
+            margin-top: 5px;
+            font-family: monospace;
+        }
+        
+        .update-info {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            color: #856404;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            font-size: 0.95rem;
+        }
+        
+        .update-info h3 {
+            color: #856404;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .update-info code {
+            background-color: #f8f9fa;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #d63384;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #6c757d;
+            font-size: 0.9rem;
+            border-top: 1px solid #e9ecef;
+            margin-top: 30px;
+            background-color: #f8f9fa;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                border-radius: 0;
+                box-shadow: none;
+            }
+            
+            body {
+                padding: 0;
+                background: white;
+            }
+            
+            h1 {
+                font-size: 1.8rem;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            header {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>2026年增值税新法及配套文件查询</h1>
+            <p class="subtitle">国家税务总局政策法规库直达链接</p>
+            <p class="subtitle">扫码查看 · 点击跳转 · 权威发布</p>
+        </header>
+        
+        <div class="content">
+            <div class="qr-section">
+                <h2 class="section-title">
+                    <i class="fas fa-qrcode"></i>
+                    扫描二维码查看文件列表
+                </h2>
+                <div id="qrcode"></div>
+                
+                <div class="qr-instructions">
+                    <p><strong>使用说明：</strong></p>
+                    <p>1. 使用手机扫描上方二维码</p>
+                    <p>2. 查看2026年增值税法及配套文件列表</p>
+                    <p>3. 点击文件标题直接跳转税务总局政策法规库查看权威内容</p>
+                </div>
+            </div>
+            
+            <div class="laws-section">
+                <h2 class="section-title">
+                    <i class="fas fa-file-alt"></i>
+                    2026年增值税法及配套文件列表
+                </h2>
+                
+                <div class="laws-list" id="lawsList">
+                    <!-- 法规列表将通过JavaScript动态生成 -->
+                </div>
+            </div>
+            
+            <div class="update-info">
+                <h3><i class="fas fa-info-circle"></i> 后续更新说明</h3>
+                <p>如需添加新的法规文件，请按以下步骤操作：</p>
+                <ol style="margin-left: 20px; margin-top: 10px;">
+                    <li>打开HTML文件，找到JavaScript部分的<code>lawsData</code>数组</li>
+                    <li>按照以下格式添加新的文件信息：</li>
+                </ol>
+                <pre style="background: #f8f9fa; padding: 15px; border-radius: 6px; margin-top: 10px; font-size: 0.85rem; overflow-x: auto;">
+{
+    id: 6, // 序号递增
+    title: "文件完整标题",
+    url: "https://fgk.chinatax.gov.cn/.../content.html" // 税务总局法规库链接
+}</pre>
+                <p style="margin-top: 10px;">保存文件后重新部署，二维码和列表将自动更新。</p>
+            </div>
+        </div>
+        
+        <footer>
+            <p>国家税务总局 | 增值税法规查询系统</p>
+            <p>本页面仅提供法规查询引导，所有内容以税务总局政策法规库为准</p>
+            <p>最后更新日期：<span id="updateDate"></span></p>
+        </footer>
+    </div>
+
+    <script>
+        // 法规数据 - 根据Excel表格提供的信息
+        const lawsData = [
+            {
+                id: 1,
+                title: "《中华人民共和国增值税法》",
+                url: "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5237365/content.html"
+            },
+            {
+                id: 2,
+                title: "《中华人民共和国增值税法实施条例》",
+                url: "https://fgk.chinatax.gov.cn/zcfgk/c100010/c5246349/content.html"
+            },
+            {
+                id: 3,
+                title: "国家税务总局关于废止《增值税一般纳税人登记管理办法》的决定",
+                url: "https://fgk.chinatax.gov.cn/zcfgk/c100011/c5246528/content.html"
+            },
+            {
+                id: 4,
+                title: "《国家税务总局关于增值税一般纳税人登记管理有关事项的公告》（国家税务总局公告2026年第2号）",
+                url: "https://fgk.china tax.gov.cn/zcfgk/c100012/c5246538/content.html"
+            },
+            {
+                id: 5,
+                title: "《财政部 税务总局关于调整光伏等产品出口退税政策的公告》（财政部 税务总局公告2026年第2号）",
+                url: "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5246745/content.html"
+            }
+        ];
+        
+        // 初始化页面
+        document.addEventListener('DOMContentLoaded', function() {
+            // 生成二维码
+            generateQRCode();
+            
+            // 显示法规列表
+            displayLawsList();
+            
+            // 设置更新日期
+            document.getElementById('updateDate').textContent = getCurrentDate();
+        });
+        
+        // 生成二维码函数
+        function generateQRCode() {
+            // 获取当前页面URL作为二维码内容
+            const pageUrl = window.location.href;
+            
+            // 生成二维码
+            const qrcodeElement = document.getElementById('qrcode');
+            qrcodeElement.innerHTML = ''; // 清空之前的内容
+            
+            QRCode.toCanvas(qrcodeElement, pageUrl, {
+                width: 200,
+                height: 200,
+                colorDark: "#1a5f7a",
+                colorLight: "#ffffff",
+                correctLevel: QRCode.CorrectLevel.H
+            }, function(error) {
+                if (error) {
+                    console.error(error);
+                    qrcodeElement.innerHTML = '<p style="color: #dc3545;">二维码生成失败，请刷新页面重试</p>';
+                }
+            });
+        }
+        
+        // 显示法规列表
+        function displayLawsList() {
+            const lawsListElement = document.getElementById('lawsList');
+            lawsListElement.innerHTML = '';
+            
+            if (lawsData.length === 0) {
+                lawsListElement.innerHTML = '<p style="text-align: center; padding: 30px; color: #6c757d;">暂无文件数据</p>';
+                return;
+            }
+            
+            lawsData.forEach(law => {
+                const lawItem = document.createElement('div');
+                lawItem.className = 'law-item';
+                
+                // 提取简短的URL用于显示
+                const shortUrl = law.url.replace('https://', '').split('/')[0];
+                
+                lawItem.innerHTML = `
+                    <a href="${law.url}" class="law-link" target="_blank">
+                        <div class="law-title">
+                            <i class="fas fa-external-link-alt"></i>
+                            ${law.title}
+                        </div>
+                        <div class="law-url">${shortUrl}...</div>
+                    </a>
+                `;
+                
+                lawsListElement.appendChild(lawItem);
+            });
+        }
+        
+        // 获取当前日期
+        function getCurrentDate() {
+            const now = new Date();
+            const year = now.getFullYear();
+            const month = String(now.getMonth() + 1).padStart(2, '0');
+            const day = String(now.getDate()).padStart(2, '0');
+            return `${year}-${month}-${day}`;
+        }
+        
+        // 导出数据函数（用于后续更新法规列表）
+        function exportLawsData() {
+            console.log("法规数据（可复制此数组用于更新）：");
+            console.log(JSON.stringify(lawsData, null, 2));
+            alert("法规数据已输出到控制台，可按F12打开开发者工具查看");
+        }
+    </script>
+</body>
+</html>
